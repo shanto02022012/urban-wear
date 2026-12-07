@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Wear - Modern fashion and everyday clothing collection.">
+  <title>URBAN WEAR — Modern Fashion Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">URBAN<span>WEAR.</span></a>
+
+  <nav class="nav" id="nav">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="#cart" class="cart">Bag (<span id="cart-count">0</span>)</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">NEW SEASON COLLECTION 2026</p>
+    <h1>Style that<br><em>speaks</em> for you.</h1>
+    <p class="hero-description">
+      Discover timeless essentials and modern styles made for your everyday life.
+    </p>
+    <a href="#shop" class="primary-btn">Explore Collection →</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Fashion collection">
+    <div class="image-label">NEW ARRIVALS<br><strong>2026 COLLECTION</strong></div>
+  </div>
+</section>
+
+<section class="categories" id="shop">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">CURATED FOR YOU</p>
+      <h2>Shop the collection</h2>
+    </div>
+    <p>Everyday fashion. Effortless style.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">All Products</button>
+    <button class="filter-btn" data-category="men">Men</button>
+    <button class="filter-btn" data-category="women">Women</button>
+    <button class="filter-btn" data-category="accessories">Accessories</button>
+  </div>
+
+  <div class="product-grid" id="product-grid">
+
+    <article class="product-card" data-category="men">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Classic white t-shirt">
+        <span class="tag">BESTSELLER</span>
+      </div>
+      <div class="product-info">
+        <div><h3>Classic White Tee</h3><p>Men's Collection</p></div>
+        <strong>৳ 850</strong>
+      </div>
+      <button class="add-btn" data-name="Classic White Tee" data-price="850">Add to Bag +</button>
+    </article>
+
+    <article class="product-card" data-category="women">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Women's dress">
+      </div>
+      <div class="product-info">
+        <div><h3>Elegant Everyday Dress</h3><p>Women's Collection</p></div>
+        <strong>৳ 1,650</strong>
+      </div>
+      <button class="add-btn" data-name="Elegant Everyday Dress" data-price="1650">Add to Bag +</button>
+    </article>
+
+    <article class="product-card" data-category="men">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=700" alt="Black shirt">
+        <span class="tag">NEW</span>
+      </div>
+      <div class="product-info">
+        <div><h3>Essential Black Shirt</h3><p>Men's Collection</p></div>
+        <strong>৳ 1,200</strong>
+      </div>
+      <button class="add-btn" data-name="Essential Black Shirt" data-price="1200">Add to Bag +</button>
+    </article>
+
+    <article class="product-card" data-category="accessories">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Classic watch">
+      </div>
+      <div class="product-info">
+        <div><h3>Minimal Classic Watch</h3><p>Accessories</p></div>
+        <strong>৳ 2,100</strong>
+      </div>
+      <button class="add-btn" data-name="Minimal Classic Watch" data-price="2100">Add to Bag +</button>
+    </article>
+
+    <article class="product-card" data-category="women">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700" alt="Casual outfit">
+      </div>
+      <div class="product-info">
+        <div><h3>Modern Casual Outfit</h3><p>Women's Collection</p></div>
+        <strong>৳ 1,450</strong>
+      </div>
+      <button class="add-btn" data-name="Modern Casual Outfit" data-price="1450">Add to Bag +</button>
+    </article>
+
+    <article class="product-card" data-category="accessories">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Fashion handbag">
+      </div>
+      <div class="product-info">
+        <div><h3>Everyday Handbag</h3><p>Accessories</p></div>
+        <strong>৳ 1,800</strong>
+      </div>
+      <button class="add-btn" data-name="Everyday Handbag" data-price="1800">Add to Bag +</button>
+    </article>
+
+  </div>
+</section>
+
+<section class="cart-section" id="cart">
+  <div class="cart-container">
+    <p class="eyebrow">YOUR SELECTION</p>
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cart-items">
+      <p class="empty-cart">Your bag is currently empty.</p>
+    </div>
+
+    <div class="cart-total">
+      <strong>Total:</strong>
+      <strong id="cart-total">৳ 0</strong>
+    </div>
+
+    <button class="primary-btn" id="order-btn">Order via WhatsApp →</button>
+    <p class="cart-note">Demo ordering experience. No payment is processed.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000" alt="Fashion store">
+  </div>
+
+  <div class="about-content">
+    <p class="eyebrow">OUR PHILOSOPHY</p>
+    <h2>Fashion is more than what you wear.</h2>
+    <p>
+      We believe great style should feel natural.
+      Our collection brings together modern design,
+      everyday comfort and timeless details.
+    </p>
+    <a href="#shop" class="text-link">Discover our collection →</a>
+  </div>
+</section>
+
+<section class="newsletter" id="contact">
+  <p class="eyebrow">STAY IN THE LOOP</p>
+  <h2>Good style. Great updates.</h2>
+  <p>Explore the latest collection and find your next favourite look.</p>
+  <a href="#shop" class="primary-btn">Shop Now →</a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo">URBAN<span>WEAR.</span></a>
+  <p>Modern fashion for everyday living.</p>
+  <p class="copyright">© 2026 Urban Wear. Demo website concept.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
